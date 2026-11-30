@@ -31177,7 +31177,7 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_Miyabi_Loop.usm": {
         "filename": "GachaPopup_Miyabi_Loop.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "1.4.0",
@@ -31190,12 +31190,18 @@
                 "state": "AVAILABLE",
                 "md5": "8ebfcdfb423e4958b1193ef902c6180c",
                 "size": 2121088
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_Miyabi_Start.usm": {
         "filename": "GachaPopup_Miyabi_Start.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "1.4.0",
@@ -31208,6 +31214,12 @@
                 "state": "AVAILABLE",
                 "md5": "4a408c0abc101017694b36a823480ac7",
                 "size": 1224288
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -33254,6 +33266,12 @@
                 "state": "DELETED",
                 "md5": null,
                 "size": null
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "e302911132a1abb81a04953bc8e241ab",
+                "size": 2379392
             }
         ]
     },
@@ -37093,7 +37111,7 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_YiXuan_Loop.usm": {
         "filename": "GachaPopup_YiXuan_Loop.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.0.0",
@@ -37106,12 +37124,18 @@
                 "state": "AVAILABLE",
                 "md5": "2d40e7030afed89d573796fb9be3ac97",
                 "size": 4046016
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_YiXuan_Start.usm": {
         "filename": "GachaPopup_YiXuan_Start.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.0.0",
@@ -37124,6 +37148,12 @@
                 "state": "AVAILABLE",
                 "md5": "4cb261d6158ff9ce54ac9dcac0ebd03d",
                 "size": 4817888
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -38126,6 +38156,12 @@
                 "state": "DELETED",
                 "md5": null,
                 "size": null
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d10c685008f02c9b9ff0025eba08ccf2",
+                "size": 5077920
             }
         ]
     },
@@ -39164,6 +39200,12 @@
                 "state": "DELETED",
                 "md5": null,
                 "size": null
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "37449007333478ba35445487bc500c04",
+                "size": 4596768
             }
         ]
     },
@@ -39194,6 +39236,12 @@
                 "state": "DELETED",
                 "md5": null,
                 "size": null
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "19824fc8bc944f43dd991e8f984f0bab",
+                "size": 8243840
             }
         ]
     },
@@ -39302,6 +39350,12 @@
                 "state": "DELETED",
                 "md5": null,
                 "size": null
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "3291b2450695381082718cff272ae2eb",
+                "size": 4598720
             }
         ]
     },
@@ -42379,7 +42433,7 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_YeShunguang_Loop.usm": {
         "filename": "GachaPopup_YeShunguang_Loop.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.5.0",
@@ -42392,12 +42446,18 @@
                 "state": "AVAILABLE",
                 "md5": "07799e7249d2fa468227c79b8c0c7c08",
                 "size": 4754176
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_YeShunguang_Start.usm": {
         "filename": "GachaPopup_YeShunguang_Start.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.5.0",
@@ -42410,6 +42470,12 @@
                 "state": "AVAILABLE",
                 "md5": "f01afb984b1cb10739cbefdf378648ec",
                 "size": 7122016
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -43471,7 +43537,7 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_CampAngelsOfDelusion_Loop.usm": {
         "filename": "GachaPopup_CampAngelsOfDelusion_Loop.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.6.0",
@@ -43484,12 +43550,18 @@
                 "state": "AVAILABLE",
                 "md5": "f1f5217145c881ef97d04ac057f7753d",
                 "size": 6224896
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_CampAngelsOfDelusion_Start.usm": {
         "filename": "GachaPopup_CampAngelsOfDelusion_Start.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "2.6.0",
@@ -43502,6 +43574,12 @@
                 "state": "AVAILABLE",
                 "md5": "fb50ea1ea9e20fe95431a53e437f7950",
                 "size": 10027168
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -45278,6 +45356,12 @@
                 "state": "AVAILABLE",
                 "md5": "967b2ff65db9afa4691e7460f4d66a7d",
                 "size": 2767040
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -45302,6 +45386,12 @@
                 "state": "AVAILABLE",
                 "md5": "4510a33dcee5818023a57ad57e03dd2e",
                 "size": 2960832
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -45326,6 +45416,12 @@
                 "state": "AVAILABLE",
                 "md5": "555425f9bb1684a30ddf2ea4580028ae",
                 "size": 8437440
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -45368,6 +45464,12 @@
                 "state": "AVAILABLE",
                 "md5": "387faf8e03b46adfe6d5785a893ece29",
                 "size": 8442048
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -46531,25 +46633,37 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_Remielle_Loop.usm": {
         "filename": "GachaPopup_Remielle_Loop.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "3.2.0",
                 "state": "AVAILABLE",
                 "md5": "eb1282d4b1a3a21131bdcbef700cb9c8",
                 "size": 5917664
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/GachaPopup/GachaPopup_Remielle_Start.usm": {
         "filename": "GachaPopup_Remielle_Start.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "3.2.0",
                 "state": "AVAILABLE",
                 "md5": "c288547643dc09180ffe8a698141acc5",
                 "size": 13118304
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -46993,13 +47107,19 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Activity/ScaryNight3_3.usm": {
         "filename": "ScaryNight3_3.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "3.3.0",
                 "state": "AVAILABLE",
                 "md5": "44019717284882eab305f4283268f722",
                 "size": 5792768
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -47012,6 +47132,12 @@
                 "state": "AVAILABLE",
                 "md5": "bcdcdbdf4d01c3e5be0d6624d30ff333",
                 "size": 392992
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "a17439f0f553ea76a2fe1ea037e3a201",
+                "size": 985376
             }
         ]
     },
@@ -47125,25 +47251,37 @@
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_Pheony.usm": {
         "filename": "Gacha_Pheony.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "3.3.0",
                 "state": "AVAILABLE",
                 "md5": "426b3428a9369a8729da87bd1f913109",
                 "size": 4303520
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_Severian.usm": {
         "filename": "Gacha_Severian.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "3.3.0",
                 "state": "AVAILABLE",
                 "md5": "47afaea0c0f5ea1ea995543b4c9ca520",
                 "size": 2888544
+            },
+            {
+                "version": "3.4.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -47264,6 +47402,12 @@
                 "state": "AVAILABLE",
                 "md5": "5911467492a67c76dbeca6f0dae328a7",
                 "size": 29802240
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "5acc4d056983798e0f2907f904616762",
+                "size": 29817248
             }
         ]
     },
@@ -47276,6 +47420,12 @@
                 "state": "AVAILABLE",
                 "md5": "d983a60a86a5e78870283f0bf3f2dc4d",
                 "size": 64645984
+            },
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "c0cf12c7606953474c715d287507acfe",
+                "size": 64641184
             }
         ]
     },
@@ -47372,6 +47522,714 @@
                 "state": "AVAILABLE",
                 "md5": "08ff449ae3e4ea32bb4d08306b687d6c",
                 "size": 4510112
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/AvatarCasualAction3740001.usm": {
+        "filename": "AvatarCasualAction3740001.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "db71092f76cd54d1cd27dc340d880510",
+                "size": 13976800
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/AvatarPose0021.usm": {
+        "filename": "AvatarPose0021.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "c7bd03b199a50d6e1339fe4c71ec3950",
+                "size": 1831840
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/AvatarPose0022.usm": {
+        "filename": "AvatarPose0022.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "dc8b537e881d9f6b8140d4dcfadcb6e3",
+                "size": 1775840
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/AvatarPose0023.usm": {
+        "filename": "AvatarPose0023.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "a0ba1525851df8de548a050f7cc64d25",
+                "size": 2240544
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_Hayyot_01.usm": {
+        "filename": "Tutorial_HardCore_Hayyot_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d064500f7ae427f31a236b683a79648c",
+                "size": 797344
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_Hayyot_02.usm": {
+        "filename": "Tutorial_HardCore_Hayyot_02.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "2588e07aacb846d55005aeceed615747",
+                "size": 1119136
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_HereticHunter_01.usm": {
+        "filename": "Tutorial_HardCore_HereticHunter_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "8a0dca89a2ba3d0b01f10774b099616c",
+                "size": 1686016
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_HereticHunter_02.usm": {
+        "filename": "Tutorial_HardCore_HereticHunter_02.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "e0ab02b006c82f073c7a6f7b57733bd9",
+                "size": 1383040
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_HereticHunter_03.usm": {
+        "filename": "Tutorial_HardCore_HereticHunter_03.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d2e3700b8731435ef095f2e6828297bc",
+                "size": 862112
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HardCore_SymbioticEtherealSinner_01.usm": {
+        "filename": "Tutorial_HardCore_SymbioticEtherealSinner_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "0c425436e6f3405a78ec6aa386471b21",
+                "size": 1029760
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/AllroundGeneralTutorial/Tutorial_HollowVenger_01.usm": {
+        "filename": "Tutorial_HollowVenger_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "c32254991197e3ad33552e8d39f839f1",
+                "size": 1692960
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialAvatarVideo1631_1.usm": {
+        "filename": "TutorialAvatarVideo1631_1.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "b3a2e5fbcb1a618c4373851e222bf4a5",
+                "size": 735776
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialAvatarVideo1631_2.usm": {
+        "filename": "TutorialAvatarVideo1631_2.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d7f4c8fb6b85052ef11eedde66f4538d",
+                "size": 1724768
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialAvatarVideo1641_1.usm": {
+        "filename": "TutorialAvatarVideo1641_1.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9ef9e0b25a7946191f23c5610125a48c",
+                "size": 1055648
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialAvatarVideo1641_2.usm": {
+        "filename": "TutorialAvatarVideo1641_2.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "10083eb88261892d8a63f5e61a407977",
+                "size": 888128
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialAvatarVideo1641_3.usm": {
+        "filename": "TutorialAvatarVideo1641_3.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "a15d6e176bd3f0c3d51709b9f7228c6d",
+                "size": 1131744
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialHackMecha_Tut01_2.usm": {
+        "filename": "TutorialHackMecha_Tut01_2.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "3773133690533853ff9ed8d9b5884181",
+                "size": 727232
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialHackMecha_Tut01_3.usm": {
+        "filename": "TutorialHackMecha_Tut01_3.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d71f36fe7a964589d00e760d5dc44c88",
+                "size": 606208
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Battle/TutorialHackMecha_Tut01_4.usm": {
+        "filename": "TutorialHackMecha_Tut01_4.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "88f86b76ed34612526ebc45454a8bdff",
+                "size": 766080
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/BranchingStories/BranchingStories_End.usm": {
+        "filename": "BranchingStories_End.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "87d797eca16fe5ea9ef48c4a1a327dbd",
+                "size": 522240
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/BranchingStories/BranchingStories_Loop.usm": {
+        "filename": "BranchingStories_Loop.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "13b48b33a50e0bbd7a2f6288441836ec",
+                "size": 4035456
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/BranchingStories/BranchingStories_Start.usm": {
+        "filename": "BranchingStories_Start.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "c26523d7a10da518826df4dd7bd92263",
+                "size": 491040
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_Kafka.usm": {
+        "filename": "Gacha_Kafka.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "2a62a6004981867ddf7c4e83fcc5e0cf",
+                "size": 2768864
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_Robin.usm": {
+        "filename": "Gacha_Robin.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "eb262ede85099b4a869986c3db959535",
+                "size": 2782432
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_Sunbringer.usm": {
+        "filename": "Gacha_Sunbringer.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9b8063478c784febc3868c55fcbaaa66",
+                "size": 5063456
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Gacha/Gacha_WeaponContrast_Robin.usm": {
+        "filename": "Gacha_WeaponContrast_Robin.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9e91a409f3c6f749f4680072a3313d95",
+                "size": 8154816
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP000B.usm": {
+        "filename": "C340_EP000B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "b18bdf0dac3ac2866138423645eb21c2",
+                "size": 150634912
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP000G.usm": {
+        "filename": "C340_EP000G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "7e3f58f97d4f59fc37909792d6a8e5cc",
+                "size": 150616640
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP020B.usm": {
+        "filename": "C340_EP020B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9bcdcac1a735615528939b39d457520e",
+                "size": 34025504
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP020G.usm": {
+        "filename": "C340_EP020G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "51ae58ec44bb45f1134e04552edebe89",
+                "size": 34021056
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP050B.usm": {
+        "filename": "C340_EP050B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9bc9fdb468923ca2f12143be680cc362",
+                "size": 63188544
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP050G.usm": {
+        "filename": "C340_EP050G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "8f12e1f0c7a36998b882a7ad023aad45",
+                "size": 63192800
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP060B.usm": {
+        "filename": "C340_EP060B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "e29eff43881147e2637d49fe58114964",
+                "size": 48586688
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP060G.usm": {
+        "filename": "C340_EP060G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "be589cddb107c105adb8023396f1653e",
+                "size": 48613952
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP070B.usm": {
+        "filename": "C340_EP070B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "9764ac97633a78f86e6a3de5f2d4eb28",
+                "size": 67588352
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP070G.usm": {
+        "filename": "C340_EP070G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "bec4be35ced03946640dbcfc0526b1e9",
+                "size": 67590144
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP100B.usm": {
+        "filename": "C340_EP100B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "883bb8fd238f798e5d506a600c9533b6",
+                "size": 36706784
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/C340_EP100G.usm": {
+        "filename": "C340_EP100G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "2391d107ef782c0230f4be6fee6a17e0",
+                "size": 36678368
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/equirectangular_origin.usm": {
+        "filename": "equirectangular_origin.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "30b026814d16eef66fdec205eda2ab81",
+                "size": 11129344
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_C34_01B.usm": {
+        "filename": "TL_C34_01B.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "62e5fe4ecc1ddc7d840d70e1201c14f0",
+                "size": 31912160
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_C34_01G.usm": {
+        "filename": "TL_C34_01G.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "967c8bbb6bd6050154a6820088368b89",
+                "size": 31914144
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_HSRTactics_00.usm": {
+        "filename": "TL_HSRTactics_00.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "7e19fa89ab66212bb6ebfe8881465c1e",
+                "size": 10894944
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_HSRTactics_04.usm": {
+        "filename": "TL_HSRTactics_04.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "6bd8abc37a80a9946e4a7d663ea93865",
+                "size": 9553760
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_HSRTactics_06.usm": {
+        "filename": "TL_HSRTactics_06.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "771c3c9d8e2b69e43ca72214e482cb09",
+                "size": 10398304
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Procedure/TL_HSRTactics_09.usm": {
+        "filename": "TL_HSRTactics_09.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "78249df7151f8c7058664f9baccc9c54",
+                "size": 11057120
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role13_01.usm": {
+        "filename": "Role13_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "d9ced96e0436d84a330a0054c21536fc",
+                "size": 1761056
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role1631_01.usm": {
+        "filename": "Role1631_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "c13878211dd973951e0a2e44b6b65ddd",
+                "size": 1974464
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role1641_01.usm": {
+        "filename": "Role1641_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "4fcaa1dbc24fb1bebf638f4b6c7dfa95",
+                "size": 1779232
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role46_01.usm": {
+        "filename": "Role46_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "bd2534a73119953120adecef063e323c",
+                "size": 1726912
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role55_01.usm": {
+        "filename": "Role55_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "4b595e73a0def5a2df86965dd3209da2",
+                "size": 2782272
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/StrategyGuide/Role64_01.usm": {
+        "filename": "Role64_01.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "691f405f9553ff329f18b9a3df636523",
+                "size": 1243200
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Transfer/HollowSwitchLayer/Zero/HadalZone_LayerEnd_test.usm": {
+        "filename": "HadalZone_LayerEnd_test.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "f1d8be49ed09e23f76faeab3af954eee",
+                "size": 341280
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Transfer/HollowSwitchLayer/Zero/HadalZone_LayerLoop_test.usm": {
+        "filename": "HadalZone_LayerLoop_test.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "be2bb2ee70f8f5d2bf9e7f69b82c4205",
+                "size": 2689632
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Transfer/HollowSwitchLayer/Zero/HadalZone_LayerStart_test.usm": {
+        "filename": "HadalZone_LayerStart_test.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "ab1bdf27a3e9391788fa1bbf620415f4",
+                "size": 273088
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/UI/ReverseSwitch_SettingVideo1.usm": {
+        "filename": "ReverseSwitch_SettingVideo1.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "3cfcc6765d0a49d1052e7772daa5f9ca",
+                "size": 1220608
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/UI/ReverseSwitch_SettingVideo2.usm": {
+        "filename": "ReverseSwitch_SettingVideo2.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "04a650f3a1c619be18835fcc32995354",
+                "size": 1228192
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Weapon/Weapon_S_1601.usm": {
+        "filename": "Weapon_S_1601.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "295eaf7a582b13a71d8acb5b7e7d495c",
+                "size": 5129056
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Weapon/Weapon_S_1641.usm": {
+        "filename": "Weapon_S_1641.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "fc596d0d9925f92d3cf4f2ba6b58550d",
+                "size": 5010272
+            }
+        ]
+    },
+    "ZenlessZoneZero_Data/StreamingAssets/Video/HD/Weapon/Weapon_S_1661.usm": {
+        "filename": "Weapon_S_1661.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "3.4.0",
+                "state": "AVAILABLE",
+                "md5": "f14aff419e0ed45297c3d61579a9d7da",
+                "size": 6838368
             }
         ]
     }
