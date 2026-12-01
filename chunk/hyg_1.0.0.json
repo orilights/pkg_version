@@ -1,0 +1,195 @@
+{
+    "retcode": 0,
+    "message": "OK",
+    "data": {
+        "build_id": "MGbZdCUERe2N",
+        "tag": "1.0.0",
+        "manifests": [
+            {
+                "category_id": "10269",
+                "category_name": "外网正式-游戏资源",
+                "manifest": {
+                    "id": "manifest_9ce7b532db1595be_fbfee859631ee96e79e2a9cb00668561",
+                    "checksum": "fbfee859631ee96e79e2a9cb00668561",
+                    "compressed_size": "1088838",
+                    "uncompressed_size": "2144975"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/chunks/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/manifests/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "matching_field": "game",
+                "stats": {
+                    "compressed_size": "12934494116",
+                    "uncompressed_size": "14177795229",
+                    "file_count": "2244",
+                    "chunk_count": "13163"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "12896454075",
+                    "uncompressed_size": "14117982489",
+                    "file_count": "2244",
+                    "chunk_count": "13106"
+                }
+            },
+            {
+                "category_id": "10507",
+                "category_name": "外网正式-语音包-中文",
+                "manifest": {
+                    "id": "manifest_368cdead86526c42_726c3bd3c442530dcd8bed8797d90d25",
+                    "checksum": "726c3bd3c442530dcd8bed8797d90d25",
+                    "compressed_size": "58921",
+                    "uncompressed_size": "109134"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/chunks/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/manifests/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "matching_field": "zh-cn",
+                "stats": {
+                    "compressed_size": "852215561",
+                    "uncompressed_size": "853744361",
+                    "file_count": "14",
+                    "chunk_count": "739"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "852215561",
+                    "uncompressed_size": "853744361",
+                    "file_count": "14",
+                    "chunk_count": "739"
+                }
+            },
+            {
+                "category_id": "10508",
+                "category_name": "外网正式-语音包-英文",
+                "manifest": {
+                    "id": "manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+                    "checksum": "6971f0c288bd792f69144780c0d9fbd3",
+                    "compressed_size": "65061",
+                    "uncompressed_size": "120593"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/chunks/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/manifests/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "matching_field": "en-us",
+                "stats": {
+                    "compressed_size": "950328390",
+                    "uncompressed_size": "954683227",
+                    "file_count": "15",
+                    "chunk_count": "817"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "950328390",
+                    "uncompressed_size": "954683227",
+                    "file_count": "15",
+                    "chunk_count": "817"
+                }
+            },
+            {
+                "category_id": "10509",
+                "category_name": "外网正式-语音包-日文",
+                "manifest": {
+                    "id": "manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+                    "checksum": "ab12e15e6ae11c8276d23e393137df68",
+                    "compressed_size": "85406",
+                    "uncompressed_size": "158376"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/chunks/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/manifests/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "matching_field": "ja-jp",
+                "stats": {
+                    "compressed_size": "1266556786",
+                    "uncompressed_size": "1276333254",
+                    "file_count": "20",
+                    "chunk_count": "1072"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "1266556786",
+                    "uncompressed_size": "1276333254",
+                    "file_count": "20",
+                    "chunk_count": "1072"
+                }
+            },
+            {
+                "category_id": "10510",
+                "category_name": "外网正式-语音包-韩文",
+                "manifest": {
+                    "id": "manifest_87a7b7908633d0e8_05e5d27f5066f3bb6dccfa6071d8139d",
+                    "checksum": "05e5d27f5066f3bb6dccfa6071d8139d",
+                    "compressed_size": "75022",
+                    "uncompressed_size": "138960"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/chunks/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.hygxbgd.com/download/update/manifests/cxia5aiodips/20261119/1.0.0/MGbZdCUERe2N",
+                    "url_suffix": ""
+                },
+                "matching_field": "ko-kr",
+                "stats": {
+                    "compressed_size": "1102818147",
+                    "uncompressed_size": "1106309118",
+                    "file_count": "17",
+                    "chunk_count": "942"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "1102818147",
+                    "uncompressed_size": "1106309118",
+                    "file_count": "17",
+                    "chunk_count": "942"
+                }
+            }
+        ]
+    }
+}
