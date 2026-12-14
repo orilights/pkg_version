@@ -1,0 +1,195 @@
+{
+    "retcode": 0,
+    "message": "OK",
+    "data": {
+        "build_id": "hsre7Zh6GkS5",
+        "tag": "7.3.0",
+        "manifests": [
+            {
+                "category_id": "10017",
+                "category_name": "游戏资源-外网",
+                "manifest": {
+                    "id": "manifest_bc5cb0c6c8649424_8218d8c6be651b9d6955b6748b07442f",
+                    "checksum": "8218d8c6be651b9d6955b6748b07442f",
+                    "compressed_size": "9751557",
+                    "uncompressed_size": "18190573"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "matching_field": "game",
+                "stats": {
+                    "compressed_size": "138775463565",
+                    "uncompressed_size": "142786081991",
+                    "file_count": "2871",
+                    "chunk_count": "122974"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "138635190391",
+                    "uncompressed_size": "142574523568",
+                    "file_count": "2871",
+                    "chunk_count": "122801"
+                }
+            },
+            {
+                "category_id": "10018",
+                "category_name": "语音包-中文-外网",
+                "manifest": {
+                    "id": "manifest_c4573b366ef83791_81b1b7582e444fca4201a84508256751",
+                    "checksum": "81b1b7582e444fca4201a84508256751",
+                    "compressed_size": "1017098",
+                    "uncompressed_size": "1886782"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "matching_field": "zh-cn",
+                "stats": {
+                    "compressed_size": "15024120558",
+                    "uncompressed_size": "15025751552",
+                    "file_count": "181",
+                    "chunk_count": "12848"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "15024120558",
+                    "uncompressed_size": "15025751552",
+                    "file_count": "181",
+                    "chunk_count": "12848"
+                }
+            },
+            {
+                "category_id": "10019",
+                "category_name": "语音包-英文-外网",
+                "manifest": {
+                    "id": "manifest_182b299e9085cfd6_94e8f460e59ecc4723708960e8e21482",
+                    "checksum": "94e8f460e59ecc4723708960e8e21482",
+                    "compressed_size": "1305999",
+                    "uncompressed_size": "2421428"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "matching_field": "en-us",
+                "stats": {
+                    "compressed_size": "19415829248",
+                    "uncompressed_size": "19417783563",
+                    "file_count": "181",
+                    "chunk_count": "16516"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "19415829248",
+                    "uncompressed_size": "19417783563",
+                    "file_count": "181",
+                    "chunk_count": "16516"
+                }
+            },
+            {
+                "category_id": "10021",
+                "category_name": "语音包-日文-外网",
+                "manifest": {
+                    "id": "manifest_732cea592362f17e_b239d2fd130304deb38cda8b94c9a827",
+                    "checksum": "b239d2fd130304deb38cda8b94c9a827",
+                    "compressed_size": "1201227",
+                    "uncompressed_size": "2227736"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "matching_field": "ja-jp",
+                "stats": {
+                    "compressed_size": "17844749431",
+                    "uncompressed_size": "17847039018",
+                    "file_count": "181",
+                    "chunk_count": "15189"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "17844749431",
+                    "uncompressed_size": "17847039018",
+                    "file_count": "181",
+                    "chunk_count": "15189"
+                }
+            },
+            {
+                "category_id": "10020",
+                "category_name": "语音包-韩文-外网",
+                "manifest": {
+                    "id": "manifest_10b992b978aeb73d_4bc6c6a55b8116be18e308befdcdf399",
+                    "checksum": "4bc6c6a55b8116be18e308befdcdf399",
+                    "compressed_size": "1065504",
+                    "uncompressed_size": "1975800"
+                },
+                "chunk_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "manifest_download": {
+                    "encryption": 0,
+                    "password": "",
+                    "compression": 1,
+                    "url_prefix": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP",
+                    "url_suffix": ""
+                },
+                "matching_field": "ko-kr",
+                "stats": {
+                    "compressed_size": "15819701972",
+                    "uncompressed_size": "15822564940",
+                    "file_count": "181",
+                    "chunk_count": "13460"
+                },
+                "deduplicated_stats": {
+                    "compressed_size": "15819269354",
+                    "uncompressed_size": "15822132347",
+                    "file_count": "181",
+                    "chunk_count": "13459"
+                }
+            }
+        ]
+    }
+}
