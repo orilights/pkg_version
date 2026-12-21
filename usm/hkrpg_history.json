@@ -1460,6 +1460,12 @@
                 "state": "AVAILABLE",
                 "md5": "81c92f3ab4215390c370b898e53348c9",
                 "size": 4945696
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7b4370c1cca6c6170da0e4f9b7524436",
+                "size": 10223936
             }
         ]
     },
@@ -8114,6 +8120,12 @@
                 "state": "AVAILABLE",
                 "md5": "08e687406bca22af0b2cefe92ed0cae7",
                 "size": 14663488
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "f63f6300dcc58225f548eee571f6dc91",
+                "size": 2626432
             }
         ]
     },
@@ -8126,6 +8138,12 @@
                 "state": "AVAILABLE",
                 "md5": "0e4bfd254289f949a4e8beacee96be0c",
                 "size": 4721312
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4229e7b062bde333b0491c268071617f",
+                "size": 513632
             }
         ]
     },
@@ -8138,6 +8156,12 @@
                 "state": "AVAILABLE",
                 "md5": "b53dfff6652c94795dd89aec495e2718",
                 "size": 7591328
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ac22a62fc3bd7a933a13d7980e202bf0",
+                "size": 1004576
             }
         ]
     },
@@ -8150,6 +8174,12 @@
                 "state": "AVAILABLE",
                 "md5": "4c0bb4c6765a881c420d2406c4607c2c",
                 "size": 27235328
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cc9ae95ecf9d785c79eb4eb1a82fd1a8",
+                "size": 3340704
             }
         ]
     },
@@ -8162,6 +8192,12 @@
                 "state": "AVAILABLE",
                 "md5": "eff063477f404dc704c4616269c498a1",
                 "size": 6720864
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3f6b28a4bcc2c2b966d03a49c2a7dd61",
+                "size": 774528
             }
         ]
     },
@@ -9056,6 +9092,12 @@
                 "state": "AVAILABLE",
                 "md5": "436a9b43f8ed8bd1d1c7db50b1f28ba5",
                 "size": 5715296
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "23b53e11fdab346aa0fc4369ea94e70a",
+                "size": 1240160
             }
         ]
     },
@@ -9068,6 +9110,12 @@
                 "state": "AVAILABLE",
                 "md5": "86ab519d9ce1fe1ad4cc8be490c133b7",
                 "size": 9959520
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "742e13096d0f23a03d2ed61c6a872827",
+                "size": 2027616
             }
         ]
     },
@@ -9080,6 +9128,12 @@
                 "state": "AVAILABLE",
                 "md5": "d270942bf1d0eea5d7e1a6ca50b7970c",
                 "size": 4952064
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0d664174394e183c883ea7c9bc336a63",
+                "size": 1227168
             }
         ]
     },
@@ -9092,6 +9146,12 @@
                 "state": "AVAILABLE",
                 "md5": "52f57ba2b0bca49a1e718a060ae7c4e2",
                 "size": 4496928
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "dc701ce88476446255368a01c01e6c1e",
+                "size": 1066944
             }
         ]
     },
@@ -9104,6 +9164,12 @@
                 "state": "AVAILABLE",
                 "md5": "7d6798ae52cde860a6788aa0688abf55",
                 "size": 2493792
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "97a712100128652a693413d43e12e40a",
+                "size": 708640
             }
         ]
     },
@@ -9116,6 +9182,12 @@
                 "state": "AVAILABLE",
                 "md5": "4f2a38ba58e4e8eca6557b7329446a85",
                 "size": 8586624
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "67479bbf17ce3845fc6d15d4086333a8",
+                "size": 1897696
             }
         ]
     },
@@ -9128,6 +9200,12 @@
                 "state": "AVAILABLE",
                 "md5": "76244261c14b335f5a02f58062ef6cc2",
                 "size": 3434816
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "e123e90255e94d280e5c281ada4eb8de",
+                "size": 571712
             }
         ]
     },
@@ -9140,6 +9218,12 @@
                 "state": "AVAILABLE",
                 "md5": "91d838ea21b39519129f8aad19cea1d7",
                 "size": 3731040
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "31897b6b2e992556029e1539bb237f27",
+                "size": 698560
             }
         ]
     },
@@ -9152,6 +9236,12 @@
                 "state": "AVAILABLE",
                 "md5": "5a12ebdd5cb58cdae91605d47490e890",
                 "size": 3114592
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "5c490fd56d168aec6e6da7a87dc02d12",
+                "size": 589376
             }
         ]
     },
@@ -9164,6 +9254,12 @@
                 "state": "AVAILABLE",
                 "md5": "387bd36897f524188db5da016365dcbe",
                 "size": 3083520
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cf0770fa24bcbf0bbc251fa9e35db075",
+                "size": 592096
             }
         ]
     },
@@ -9176,6 +9272,12 @@
                 "state": "AVAILABLE",
                 "md5": "494a8a632f3462cc4885afdab36a6224",
                 "size": 3254624
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6f05f486a4678808abdb292cfccb97e8",
+                "size": 651520
             }
         ]
     },
@@ -9188,6 +9290,12 @@
                 "state": "AVAILABLE",
                 "md5": "c9a0f557e88ab36bf4504ffa0824483a",
                 "size": 3784896
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4e566158a5bda3fd1d75f780e8ddeae6",
+                "size": 704928
             }
         ]
     },
@@ -9200,6 +9308,12 @@
                 "state": "AVAILABLE",
                 "md5": "f1359c6bad36ebb226ff0a6b697b51d6",
                 "size": 3172576
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "bc72c2e8eb83f83643962f8d28c9c94b",
+                "size": 593824
             }
         ]
     },
@@ -9212,6 +9326,12 @@
                 "state": "AVAILABLE",
                 "md5": "dbce962970b71013d883ee9741927f59",
                 "size": 2837760
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "30c6cbeac18f3c322df39bd86a2c0d8a",
+                "size": 496128
             }
         ]
     },
@@ -9224,6 +9344,12 @@
                 "state": "AVAILABLE",
                 "md5": "1d75dbc18cff624834b240d7d8e0dcd9",
                 "size": 15531872
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cb3f56ff192464451d514e9ffb2cdc9f",
+                "size": 3005216
             }
         ]
     },
@@ -10268,6 +10394,12 @@
                 "state": "AVAILABLE",
                 "md5": "c07efff055271e5d617d6fea4c4295b7",
                 "size": 17867328
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "14d6f883f16e9b3acf551884534af025",
+                "size": 3352992
             }
         ]
     },
@@ -10280,6 +10412,12 @@
                 "state": "AVAILABLE",
                 "md5": "c0aeba1c215691ce8f9372f6d2de2d90",
                 "size": 4058304
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "302f39fc0d00ce1c721f0fa51f6decff",
+                "size": 826208
             }
         ]
     },
@@ -11276,6 +11414,12 @@
                 "state": "AVAILABLE",
                 "md5": "09413ce658758af2d77587d2948ccbcc",
                 "size": 14994688
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "1197d2132ed7bb7c6f55afe773fc344e",
+                "size": 3072032
             }
         ]
     },
@@ -11288,6 +11432,12 @@
                 "state": "AVAILABLE",
                 "md5": "bd9ee2ca632ed4da2f9cd760dcef983c",
                 "size": 18471776
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cd342db715e50193341f4aed813d2d2e",
+                "size": 3577568
             }
         ]
     },
@@ -11300,6 +11450,12 @@
                 "state": "AVAILABLE",
                 "md5": "b3bde05224f61f5747df61c9d1688dd6",
                 "size": 18480544
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ef88efc7936a355728dacb102ecce3b6",
+                "size": 3596512
             }
         ]
     },
@@ -11312,6 +11468,12 @@
                 "state": "AVAILABLE",
                 "md5": "a55dc08a372acb880330491097a6e2df",
                 "size": 23024448
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "add42b4aa1cbf622d83fefedbbd14c4b",
+                "size": 4311264
             }
         ]
     },
@@ -11324,6 +11486,12 @@
                 "state": "AVAILABLE",
                 "md5": "6edf2202128064a7dbcc83d2bc943b94",
                 "size": 13139584
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3e96a47e1b7eae2a832dd736b295c183",
+                "size": 2572384
             }
         ]
     },
@@ -11336,6 +11504,12 @@
                 "state": "AVAILABLE",
                 "md5": "38b5058e2ec68a21ba1e580698eb22b2",
                 "size": 14509728
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7dee9a5e9af141b81cd7571ae0cdb40d",
+                "size": 2844352
             }
         ]
     },
@@ -11348,6 +11522,12 @@
                 "state": "AVAILABLE",
                 "md5": "9c78b8d1f48434a9e571daaeef226d8c",
                 "size": 13945536
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4321adad63c892919dba6655ef05bfc5",
+                "size": 2850688
             }
         ]
     },
@@ -11360,6 +11540,12 @@
                 "state": "AVAILABLE",
                 "md5": "fb6ee53f9b547cf2f36a41214d3abb39",
                 "size": 15832544
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "63aa6a06dedc66873bfa939e4f9f6769",
+                "size": 3093056
             }
         ]
     },
@@ -11372,6 +11558,12 @@
                 "state": "AVAILABLE",
                 "md5": "67e85f2abb73af4986862328aa50b509",
                 "size": 14598176
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "929ec28e5952f604a050e3fb130248c8",
+                "size": 3257568
             }
         ]
     },
@@ -11384,6 +11576,12 @@
                 "state": "AVAILABLE",
                 "md5": "40b8e1657fd81ce806b8cef27e53e61d",
                 "size": 7932256
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c5f947e304b9abc6b33be42b0034d10d",
+                "size": 1840000
             }
         ]
     },
@@ -11396,6 +11594,12 @@
                 "state": "AVAILABLE",
                 "md5": "9287bc82976b79a432b30daca77b716e",
                 "size": 10862016
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fc1d9741cd1ebc83b6bbf3c7797127c5",
+                "size": 1922624
             }
         ]
     },
@@ -11408,6 +11612,12 @@
                 "state": "AVAILABLE",
                 "md5": "9138158e1eefe2a3e6524be794d96cb7",
                 "size": 8153184
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b4388ebdd0ab65fb991fd56939e247ad",
+                "size": 1719584
             }
         ]
     },
@@ -11420,6 +11630,12 @@
                 "state": "AVAILABLE",
                 "md5": "0a491c0118606b4f97c60c5c73821cbb",
                 "size": 21537632
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d83df93aa2a0883974fda12f36e671d9",
+                "size": 4122336
             }
         ]
     },
@@ -11432,6 +11648,12 @@
                 "state": "AVAILABLE",
                 "md5": "ef42722541c98e429105b79e439db756",
                 "size": 4654016
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "151f0d7e05beedb0810a9f7d49303e27",
+                "size": 1162112
             }
         ]
     },
@@ -11444,6 +11666,12 @@
                 "state": "AVAILABLE",
                 "md5": "7b7a57f5abdb93e7e8546b363e1ea054",
                 "size": 17351072
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ee358b3e5cc00756bb3fb92632cea4d5",
+                "size": 3811616
             }
         ]
     },
@@ -11456,6 +11684,12 @@
                 "state": "AVAILABLE",
                 "md5": "681360c12afe233286374b86fef1fc67",
                 "size": 10533792
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "52c37893e235f0bcf4b5138c6a290711",
+                "size": 2316736
             }
         ]
     },
@@ -11468,6 +11702,12 @@
                 "state": "AVAILABLE",
                 "md5": "3c2feb93c0016c29966d6b5713e97e2d",
                 "size": 6886304
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2980ea9c34b76e535de679654962face",
+                "size": 1156576
             }
         ]
     },
@@ -11480,6 +11720,12 @@
                 "state": "AVAILABLE",
                 "md5": "6741045a1223663f097df848d1c65620",
                 "size": 12867648
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "e4dc3e82c65dea6024a2183e8ee878f2",
+                "size": 2244928
             }
         ]
     },
@@ -11492,6 +11738,12 @@
                 "state": "AVAILABLE",
                 "md5": "74b72285b32f050f6d6389a459978708",
                 "size": 9302048
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "f85a9a4ffe7996de113e91ca37501f92",
+                "size": 1473280
             }
         ]
     },
@@ -11504,6 +11756,12 @@
                 "state": "AVAILABLE",
                 "md5": "3d315b4e8e03580b18f144a68da3f631",
                 "size": 14706560
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "132e5b4ba71ce9d0ffcf5cce8c795a99",
+                "size": 3232096
             }
         ]
     },
@@ -11516,6 +11774,12 @@
                 "state": "AVAILABLE",
                 "md5": "8a9cdca7a8db9168a642bd07ef30eae8",
                 "size": 19528800
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "490a17ae941d183ffe8da8cf3fc09bb8",
+                "size": 4463328
             }
         ]
     },
@@ -11528,6 +11792,12 @@
                 "state": "AVAILABLE",
                 "md5": "ccecad685b07a87553c50c98d1b5d8ad",
                 "size": 9538720
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2af5768d90f9a71668d3066711ac7507",
+                "size": 2032128
             }
         ]
     },
@@ -11540,6 +11810,12 @@
                 "state": "AVAILABLE",
                 "md5": "49a32c713105a3fef833c32dc7f593a2",
                 "size": 5953376
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "866a40b364454b1634efd550d072c641",
+                "size": 928544
             }
         ]
     },
@@ -11552,6 +11828,12 @@
                 "state": "AVAILABLE",
                 "md5": "278de12e802c89f4ebfc471bac8b6bf4",
                 "size": 6692192
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0a64cb9d5b20b6f097e8492504f5b607",
+                "size": 1108096
             }
         ]
     },
@@ -11564,6 +11846,12 @@
                 "state": "AVAILABLE",
                 "md5": "82483601df6a9ec4113d0a45c118e9bf",
                 "size": 13601696
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c43c7376957b80558e44931b66038237",
+                "size": 2743232
             }
         ]
     },
@@ -11576,6 +11864,12 @@
                 "state": "AVAILABLE",
                 "md5": "4635d4e565e81a3418e02b84bb9a0a4a",
                 "size": 11564768
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d0ef744467f22bcea6ae39ca0f85af92",
+                "size": 2468896
             }
         ]
     },
@@ -11588,6 +11882,12 @@
                 "state": "AVAILABLE",
                 "md5": "7b0d6f381fcb3c5944e18d991325a12b",
                 "size": 11404608
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b22f11e0fac4750615a4d261ee01d500",
+                "size": 1981280
             }
         ]
     },
@@ -11600,6 +11900,12 @@
                 "state": "AVAILABLE",
                 "md5": "efcb46d58ce4abbad58e2755e741ae3c",
                 "size": 13087264
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "07dc4ed111825146b2ff5b252a2c437c",
+                "size": 3042912
             }
         ]
     },
@@ -11612,6 +11918,12 @@
                 "state": "AVAILABLE",
                 "md5": "89ab47e371a0921709fe597029a7569f",
                 "size": 14078432
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "65345cc819b2889955c5460bea751704",
+                "size": 2748288
             }
         ]
     },
@@ -11624,6 +11936,12 @@
                 "state": "AVAILABLE",
                 "md5": "765d3e031fb752d979506ecee537015c",
                 "size": 11017440
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a59e8cef765ade8a48b8387464c8d9e0",
+                "size": 2262496
             }
         ]
     },
@@ -11636,6 +11954,12 @@
                 "state": "AVAILABLE",
                 "md5": "e3faaea754b2ffeb818c1a481b31a5f1",
                 "size": 11797056
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c727a3185a3aebc55cc503faa9ab0307",
+                "size": 2609792
             }
         ]
     },
@@ -11648,6 +11972,12 @@
                 "state": "AVAILABLE",
                 "md5": "c4e2e640e612f99f4e33407904536963",
                 "size": 15831296
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6acb2c18db4c1f0d979226874aa35549",
+                "size": 3301792
             }
         ]
     },
@@ -11660,6 +11990,12 @@
                 "state": "AVAILABLE",
                 "md5": "49cbcf1c0231e4fc5443081fa8878797",
                 "size": 11869120
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fa790a3d4429fb9dfa7760ff1c477ff1",
+                "size": 2176928
             }
         ]
     },
@@ -11672,6 +12008,12 @@
                 "state": "AVAILABLE",
                 "md5": "eedbd85b487a8353e31abca1e70cfc95",
                 "size": 13184320
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "8bbd6e4878e9f7828313d59371979fbb",
+                "size": 3022240
             }
         ]
     },
@@ -11684,6 +12026,12 @@
                 "state": "AVAILABLE",
                 "md5": "6c4a55ac28958d1cdcc294e13be89191",
                 "size": 17243808
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c27d60ad6c80010d6fcee38eac68ccb4",
+                "size": 3513056
             }
         ]
     },
@@ -12146,6 +12494,12 @@
                 "state": "AVAILABLE",
                 "md5": "6963596c8b80f8242d191cea5d609b73",
                 "size": 22785920
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "74651fd3ee6f459197aee9dfaf5c0c5a",
+                "size": 4214016
             }
         ]
     },
@@ -12956,6 +13310,12 @@
                 "state": "AVAILABLE",
                 "md5": "1a44f4b143107fbf37e9e2f39186e66d",
                 "size": 10053536
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cc3647a8362f600440542bb0c9008066",
+                "size": 10002432
             }
         ]
     },
@@ -12968,6 +13328,12 @@
                 "state": "AVAILABLE",
                 "md5": "89bf5573918c0eb5731cbae828b4f170",
                 "size": 25530720
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "dcf5d637e47c3b5cb2dd2983777da682",
+                "size": 5640256
             }
         ]
     },
@@ -12980,6 +13346,12 @@
                 "state": "AVAILABLE",
                 "md5": "ebe23a6e3064fdd2f7e6b97a8d55c1b9",
                 "size": 36292224
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b965fc6261c5842a784720509850002c",
+                "size": 6424512
             }
         ]
     },
@@ -12992,6 +13364,12 @@
                 "state": "AVAILABLE",
                 "md5": "5ab0479e0e768a20b2775ace42e34f0c",
                 "size": 4499200
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "aa440e09d6c5edf1487cefdb91e2ebc9",
+                "size": 751200
             }
         ]
     },
@@ -13004,6 +13382,12 @@
                 "state": "AVAILABLE",
                 "md5": "fbde20c1b2136084febdced1f7711cae",
                 "size": 7975040
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3d143c917fd20f7b8a89b5e5c6c898ef",
+                "size": 1429856
             }
         ]
     },
@@ -13016,6 +13400,12 @@
                 "state": "AVAILABLE",
                 "md5": "d3e290cf73cb302c91c2edec5d5e2c05",
                 "size": 7422944
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d7241cf2a131332add458e926dc10d28",
+                "size": 1515552
             }
         ]
     },
@@ -13028,6 +13418,12 @@
                 "state": "AVAILABLE",
                 "md5": "2b59fb101812d4ce6f5fa834786d1855",
                 "size": 5849696
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "52c27bc179c927fe794e5ac44a5d9831",
+                "size": 1462368
             }
         ]
     },
@@ -13040,6 +13436,12 @@
                 "state": "AVAILABLE",
                 "md5": "a46ec7a5fabb0f6a2fe2839d125351fe",
                 "size": 6894336
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cb612488938d6908c55f9cdf2d3ca6b1",
+                "size": 1599872
             }
         ]
     },
@@ -13052,6 +13454,12 @@
                 "state": "AVAILABLE",
                 "md5": "ac00327dd66f0de59b56a3f2dbf19594",
                 "size": 20283264
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "be183a1dc6bd77a8cbec96a6867af540",
+                "size": 3728416
             }
         ]
     },
@@ -13064,6 +13472,12 @@
                 "state": "AVAILABLE",
                 "md5": "ba97aefb86e5eb67852eaa3fe1e9ee22",
                 "size": 17040256
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "1e9d4d91d59e93706d8b111de9a47ffa",
+                "size": 3272192
             }
         ]
     },
@@ -13076,6 +13490,12 @@
                 "state": "AVAILABLE",
                 "md5": "50fdb87d7542202a67ef3aef025e41b8",
                 "size": 6586080
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "e76cd25c67398e238407746edb335963",
+                "size": 1456672
             }
         ]
     },
@@ -13088,6 +13508,12 @@
                 "state": "AVAILABLE",
                 "md5": "9df052ae6888ce29165794aaf45fdeff",
                 "size": 20131232
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a65fcda968518e7c2ed12a84cbd6ee9d",
+                "size": 3751136
             }
         ]
     },
@@ -13100,6 +13526,12 @@
                 "state": "AVAILABLE",
                 "md5": "e2ab0c244d264f019d7a058a27b171b4",
                 "size": 3576512
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2b956ec55d5115c83ba0215546cc5f90",
+                "size": 642816
             }
         ]
     },
@@ -13112,6 +13544,12 @@
                 "state": "AVAILABLE",
                 "md5": "42e1d17b2a9115cb976bbe58824b1f34",
                 "size": 5002400
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "89a91549c18d1b3e85c40de7a414f05d",
+                "size": 1032576
             }
         ]
     },
@@ -13124,6 +13562,12 @@
                 "state": "AVAILABLE",
                 "md5": "464dced8215ddceee73494291b416cc2",
                 "size": 2822016
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fda1422d0e19ac362eb877bfe292d8b1",
+                "size": 650592
             }
         ]
     },
@@ -13136,6 +13580,12 @@
                 "state": "AVAILABLE",
                 "md5": "e1b1f03d47b76735c358594f9b123460",
                 "size": 5144832
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "1e780afc5a0880d94153f7150efec950",
+                "size": 1053792
             }
         ]
     },
@@ -13148,6 +13598,12 @@
                 "state": "AVAILABLE",
                 "md5": "80cf28a9b6e36aaa64aea15758a2afb5",
                 "size": 4452160
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "81ee1e591ab8b117147a7b81eaa78911",
+                "size": 1053888
             }
         ]
     },
@@ -13160,6 +13616,12 @@
                 "state": "AVAILABLE",
                 "md5": "ee4cc80af7eff41e77ec82eabbbefe04",
                 "size": 6724768
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "35abe72fde47f3da5688debac1498896",
+                "size": 1225632
             }
         ]
     },
@@ -13172,6 +13634,12 @@
                 "state": "AVAILABLE",
                 "md5": "79af22a839a365b36a26947feea674f6",
                 "size": 7174176
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0903a7a14fbb980469811191b0ca619c",
+                "size": 1393728
             }
         ]
     },
@@ -13184,6 +13652,12 @@
                 "state": "AVAILABLE",
                 "md5": "c3f809eb7f933ea08eaac54ea94f8610",
                 "size": 5574560
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4ff6444513b1de8ec61baef9e2d33aee",
+                "size": 1163776
             }
         ]
     },
@@ -13196,6 +13670,12 @@
                 "state": "AVAILABLE",
                 "md5": "8e6c9a157a251cf22ccc3540abd2e45b",
                 "size": 3753760
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cdb8f97f036c5dde25984597c27ee75a",
+                "size": 854144
             }
         ]
     },
@@ -13208,6 +13688,12 @@
                 "state": "AVAILABLE",
                 "md5": "6b4ef9e7abfadbdbe3c1e39e00fb6410",
                 "size": 3454816
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4beb3d8d2e98923de6bf51e702f11cbb",
+                "size": 789408
             }
         ]
     },
@@ -13220,6 +13706,12 @@
                 "state": "AVAILABLE",
                 "md5": "399eba3b9df67595ee3441177486411a",
                 "size": 5882784
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c0b4a8fb1f7d3303ea4e06b045e96037",
+                "size": 1186656
             }
         ]
     },
@@ -13232,6 +13724,12 @@
                 "state": "AVAILABLE",
                 "md5": "68c6fe80565dd92537fd2712839e268a",
                 "size": 2792960
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "de39f3ecba107e7937ddc8a8b7fd1345",
+                "size": 833792
             }
         ]
     },
@@ -13604,6 +14102,12 @@
                 "state": "AVAILABLE",
                 "md5": "8814eef0dfb5ac76ae2db4aa4e32a247",
                 "size": 27872544
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "59f5fb879de7d1de66496982be6666b2",
+                "size": 5364000
             }
         ]
     },
@@ -13616,6 +14120,12 @@
                 "state": "AVAILABLE",
                 "md5": "fbf7cd99b69e0158232da187d8b448cd",
                 "size": 14192960
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cd60c17fb26b8a12d83616818e01bf16",
+                "size": 2358208
             }
         ]
     },
@@ -14006,6 +14516,12 @@
                 "state": "AVAILABLE",
                 "md5": "a882bc5d78db191d3b13efae3f391901",
                 "size": 20825856
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a01b324cb1ec943eae8ab9575441da88",
+                "size": 4724064
             }
         ]
     },
@@ -14024,6 +14540,12 @@
                 "state": "AVAILABLE",
                 "md5": "19434bf784f71dbf070556bed70e68e6",
                 "size": 6004928
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "eb2b8f827f2dd4d83beb7a86a5c9903d",
+                "size": 1149440
             }
         ]
     },
@@ -14042,6 +14564,12 @@
                 "state": "AVAILABLE",
                 "md5": "4de5e82b6ec1dcb375c9271c4b582b0e",
                 "size": 14325664
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7b8b06bfb3dfa29d70ab0c2ce46c1ae2",
+                "size": 2581664
             }
         ]
     },
@@ -14060,6 +14588,12 @@
                 "state": "AVAILABLE",
                 "md5": "0db248dcf0dfaf56b21ce5bdf75d2fad",
                 "size": 8777472
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "484b409d73c465d6728609a635d57744",
+                "size": 1622976
             }
         ]
     },
@@ -14078,6 +14612,12 @@
                 "state": "AVAILABLE",
                 "md5": "aff1cf0434d59b1594fbf01eb961ae3a",
                 "size": 7204704
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b45775fbc988bc5f893be84982f3556b",
+                "size": 1712384
             }
         ]
     },
@@ -14096,6 +14636,12 @@
                 "state": "AVAILABLE",
                 "md5": "a223c4f101d09f3e1e8238a67fd5a1d9",
                 "size": 6751232
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "f1e16f6949392dac154f6024a68270ba",
+                "size": 1399392
             }
         ]
     },
@@ -14114,6 +14660,12 @@
                 "state": "AVAILABLE",
                 "md5": "e901be1064318f465d04f2419c1eccd9",
                 "size": 11608608
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3ac3b73a2ba68f1b20302763b2568c63",
+                "size": 2582240
             }
         ]
     },
@@ -14126,6 +14678,12 @@
                 "state": "AVAILABLE",
                 "md5": "204e71392c362c3af0728e0f84de0380",
                 "size": 14842752
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "335ed1a269cd859fd00a37ecda123bd5",
+                "size": 3112224
             }
         ]
     },
@@ -14138,6 +14696,12 @@
                 "state": "AVAILABLE",
                 "md5": "e82ec7950b5275c31f1fecfd2c966392",
                 "size": 16893536
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ed8fc7d776af446366931f590a762c5e",
+                "size": 3557312
             }
         ]
     },
@@ -14156,6 +14720,12 @@
                 "state": "AVAILABLE",
                 "md5": "4641e92ebb0099a53d4a21fa9d3a3c55",
                 "size": 3313152
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "80c87f731bd11c60dbdf5a3ff4ff6260",
+                "size": 583584
             }
         ]
     },
@@ -14174,6 +14744,12 @@
                 "state": "AVAILABLE",
                 "md5": "59dd659f785dfd6986df7fb90165b4e6",
                 "size": 14849952
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7e4b922324188e7cab2f27a127ded914",
+                "size": 3006336
             }
         ]
     },
@@ -14192,6 +14768,12 @@
                 "state": "AVAILABLE",
                 "md5": "4e8929b1d96e72d2997958e882c7aa17",
                 "size": 13283808
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "73c8b612e084435726de64aa04fe02f8",
+                "size": 2973216
             }
         ]
     },
@@ -14210,6 +14792,12 @@
                 "state": "AVAILABLE",
                 "md5": "0869b6fc343a5e0ceca030c9a50501f0",
                 "size": 5319936
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "75c6abc068eec77055f0c2a5c042f530",
+                "size": 1066816
             }
         ]
     },
@@ -14228,6 +14816,12 @@
                 "state": "AVAILABLE",
                 "md5": "f76c98fdf59c60e449c47fda796534a5",
                 "size": 6129216
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "df50d028b227eeedea2dd8261d6ad181",
+                "size": 1108992
             }
         ]
     },
@@ -14246,6 +14840,12 @@
                 "state": "AVAILABLE",
                 "md5": "0678f8302ee8e12c8ae9bc9fb93a60e2",
                 "size": 14272512
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "92c45988744ec3395f5dc177473efe45",
+                "size": 2412832
             }
         ]
     },
@@ -14696,6 +15296,12 @@
                 "state": "AVAILABLE",
                 "md5": "bf1acd8e75bd2a5dc2a6d0a422f70ebb",
                 "size": 6837152
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6215f6a38c3ee097539837a7a7e45fa2",
+                "size": 1198144
             }
         ]
     },
@@ -14708,6 +15314,12 @@
                 "state": "AVAILABLE",
                 "md5": "408f8586bdbf160c4930a5833995b070",
                 "size": 5212672
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "817754345f5ae747117544e83ef34da0",
+                "size": 1010272
             }
         ]
     },
@@ -14720,6 +15332,12 @@
                 "state": "AVAILABLE",
                 "md5": "aab1d68d88ab20f8795fe2819a3ca210",
                 "size": 20663552
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4303581acdead991e0802e82dd7b592d",
+                "size": 4732576
             }
         ]
     },
@@ -14732,6 +15350,12 @@
                 "state": "AVAILABLE",
                 "md5": "2e688e375fe85a2a0b97b460e017ebe4",
                 "size": 13120128
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cee34f661ef285720face32989486ee2",
+                "size": 3123328
             }
         ]
     },
@@ -14744,6 +15368,12 @@
                 "state": "AVAILABLE",
                 "md5": "38c82fdef6f259a775190605ec537111",
                 "size": 2813376
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "949eae68fbf55e4a695ce3a5f2ddc8df",
+                "size": 435712
             }
         ]
     },
@@ -14756,6 +15386,12 @@
                 "state": "AVAILABLE",
                 "md5": "b6e1d743726bd69047aa737124cccd2c",
                 "size": 4556768
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ce6fbad387c4695d3f1d9b404525cd55",
+                "size": 565312
             }
         ]
     },
@@ -14768,6 +15404,12 @@
                 "state": "AVAILABLE",
                 "md5": "ff2aa83c038c564bc1bbc581d8a9a48e",
                 "size": 7816384
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "1455b908a050c587b87780b37aade44e",
+                "size": 965120
             }
         ]
     },
@@ -14780,6 +15422,12 @@
                 "state": "AVAILABLE",
                 "md5": "c6a02bc9f135f6a275e67e6855172d5c",
                 "size": 9586272
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2f191bbc50e408e220c880d8a350931f",
+                "size": 1201760
             }
         ]
     },
@@ -14792,6 +15440,12 @@
                 "state": "AVAILABLE",
                 "md5": "f75618c84e6db7657d580ff4ab6e3974",
                 "size": 12206752
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fbee4d7348a6b5f665e25ebff5f8d258",
+                "size": 1685920
             }
         ]
     },
@@ -14804,6 +15458,12 @@
                 "state": "AVAILABLE",
                 "md5": "dd7d05ebd72696afbc1f69610ab3033c",
                 "size": 3525248
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a498a3ef5b5f8c5ef0b87564b6cb139e",
+                "size": 494464
             }
         ]
     },
@@ -14816,6 +15476,12 @@
                 "state": "AVAILABLE",
                 "md5": "1ee5b2902a82145cd606b6d48cb1c33a",
                 "size": 8512864
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "59cc6e509dccc3f93bf950696b5537d2",
+                "size": 1083712
             }
         ]
     },
@@ -14828,6 +15494,12 @@
                 "state": "AVAILABLE",
                 "md5": "982e89f7079dea386bbfb2d16932ba9a",
                 "size": 14167648
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "26de99e85dae8a80361ecc0791166e98",
+                "size": 2864896
             }
         ]
     },
@@ -14840,6 +15512,12 @@
                 "state": "AVAILABLE",
                 "md5": "1b47a1307bcb48f83ff4e2e1170cb7b0",
                 "size": 14422816
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cab1cc8637fe178d8807d5ca4c919b83",
+                "size": 2846944
             }
         ]
     },
@@ -14852,6 +15530,12 @@
                 "state": "AVAILABLE",
                 "md5": "43f66f120debea0da4205f82dcf7a5cc",
                 "size": 12028224
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "5742e9b27c57e952c37e1905c34612e9",
+                "size": 2412224
             }
         ]
     },
@@ -15980,6 +16664,12 @@
                 "state": "AVAILABLE",
                 "md5": "4d73c64315683231e96f8a78d6acfd4b",
                 "size": 6457888
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cac03c463ab49a1f0d6b7ba4ad80c602",
+                "size": 6455072
             }
         ]
     },
@@ -15992,6 +16682,12 @@
                 "state": "AVAILABLE",
                 "md5": "0c6bd277b3d726dce5729ac6574ae4bc",
                 "size": 14590560
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fed9e869da98f62221698bacef40133d",
+                "size": 14595808
             }
         ]
     },
@@ -16004,6 +16700,12 @@
                 "state": "AVAILABLE",
                 "md5": "01c29ef2d31b402316f2cf48bd8abe2b",
                 "size": 8991840
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "31fe8177d3971e02bdb96be414e7b63b",
+                "size": 8986688
             }
         ]
     },
@@ -16016,6 +16718,12 @@
                 "state": "AVAILABLE",
                 "md5": "8696db15db225d876930d938d82a3e3c",
                 "size": 22285792
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "16ee537528f93d8a8dd481eca0839228",
+                "size": 4082400
             }
         ]
     },
@@ -16028,6 +16736,12 @@
                 "state": "AVAILABLE",
                 "md5": "989bafd8f6e270e152c67d80d79d8966",
                 "size": 12293600
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "24103d77f71787a7b481846c00c43403",
+                "size": 2297888
             }
         ]
     },
@@ -16040,6 +16754,12 @@
                 "state": "AVAILABLE",
                 "md5": "bf51929014373cb470fd2740ea6f8314",
                 "size": 14084256
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "da6d9329e0fe2a28525fc254e4ac60af",
+                "size": 2604032
             }
         ]
     },
@@ -16052,6 +16772,12 @@
                 "state": "AVAILABLE",
                 "md5": "6033521901a571aa5faaa5dc549aef8f",
                 "size": 6219136
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0c2a58a619d32d47294be5387c12f3df",
+                "size": 1098336
             }
         ]
     },
@@ -16064,6 +16790,12 @@
                 "state": "AVAILABLE",
                 "md5": "882087da74ebf54ea93750d7eb74694c",
                 "size": 8113824
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "600dabb1a6b096dd2fdffaa321cbd74e",
+                "size": 1478496
             }
         ]
     },
@@ -16076,6 +16808,12 @@
                 "state": "AVAILABLE",
                 "md5": "b0582af0f6b2c58da4329e8bc39f2956",
                 "size": 58680288
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cf29c4551789b738cf92bcf04ec9186c",
+                "size": 58657376
             }
         ]
     },
@@ -16088,6 +16826,12 @@
                 "state": "AVAILABLE",
                 "md5": "3cb7d9d9ac1dd7cebab4bfbd27c69a0e",
                 "size": 42257472
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "cbf9fc7a5ac47fc0b666891f21da6420",
+                "size": 42637952
             }
         ]
     },
@@ -16100,6 +16844,12 @@
                 "state": "AVAILABLE",
                 "md5": "0846f6cdef0ef5061bef5096c1fa5bd3",
                 "size": 42289568
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "29d1016dfa9934c42c9139b795ec1c27",
+                "size": 42682848
             }
         ]
     },
@@ -16304,6 +17054,12 @@
                 "state": "AVAILABLE",
                 "md5": "94e25c4e3359824a2fd2e5bfc2d5dfb7",
                 "size": 43272832
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c4496b6ede2647b3d10a46726390f22e",
+                "size": 43302528
             }
         ]
     },
@@ -16322,42 +17078,66 @@
                 "state": "AVAILABLE",
                 "md5": "7f7a1528a083feb87585632fd38f5d87",
                 "size": 16308064
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fb6cdf391766e92a9e3d003c232236ee",
+                "size": 3313152
             }
         ]
     },
     "StarRail_Data/StreamingAssets/Video/Windows/CS_AvatarShowLoop_1511.usm": {
         "filename": "CS_AvatarShowLoop_1511.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "4.7.0",
                 "state": "AVAILABLE",
                 "md5": "d59ee0e777599dd37c17dfad20220945",
                 "size": 3178272
+            },
+            {
+                "version": "4.8.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "StarRail_Data/StreamingAssets/Video/Windows/CS_AvatarShowTransition_1511.usm": {
         "filename": "CS_AvatarShowTransition_1511.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "4.7.0",
                 "state": "AVAILABLE",
                 "md5": "35c75d89e6365fb26b7d0cf8751d92af",
                 "size": 5571232
+            },
+            {
+                "version": "4.8.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
     "StarRail_Data/StreamingAssets/Video/Windows/CS_AvatarShow_1511.usm": {
         "filename": "CS_AvatarShow_1511.usm",
-        "state": "AVAILABLE",
+        "state": "DELETED",
         "versions": [
             {
                 "version": "4.7.0",
                 "state": "AVAILABLE",
                 "md5": "84cc777140484d3ea6d2dffcfd05e417",
                 "size": 14179136
+            },
+            {
+                "version": "4.8.0",
+                "state": "DELETED",
+                "md5": null,
+                "size": null
             }
         ]
     },
@@ -16406,6 +17186,12 @@
                 "state": "AVAILABLE",
                 "md5": "592602b3f6a8f7a79105b6ead59f60fe",
                 "size": 91342432
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0513d9047eab53d57692a98515a5c818",
+                "size": 91303296
             }
         ]
     },
@@ -16418,6 +17204,12 @@
                 "state": "AVAILABLE",
                 "md5": "e586e188a779c26bf5757c85e0d2fdf5",
                 "size": 91337632
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2a3c5f87ad78d369edb7ed5fcfead7df",
+                "size": 91322368
             }
         ]
     },
@@ -16430,6 +17222,12 @@
                 "state": "AVAILABLE",
                 "md5": "1a2690316c4f5de4358c82e22532e7cf",
                 "size": 118857280
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "335fc497fa8712f6ddd0287fe434088e",
+                "size": 118849696
             }
         ]
     },
@@ -16442,6 +17240,12 @@
                 "state": "AVAILABLE",
                 "md5": "2399b2d7cec56deb68e5b0f9a344f84b",
                 "size": 118887808
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3e0d159d702bf472e86fb158997d5686",
+                "size": 118890560
             }
         ]
     },
@@ -16490,6 +17294,12 @@
                 "state": "AVAILABLE",
                 "md5": "333784565e16266aa09169a022d70a88",
                 "size": 66733664
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "514b4247b5891456cb0655b8ded5fd59",
+                "size": 66722336
             }
         ]
     },
@@ -16502,6 +17312,12 @@
                 "state": "AVAILABLE",
                 "md5": "9ee38e3bcd3f57a7054dcda8e5a9d5d2",
                 "size": 66711488
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ae68946d94b2c002bbf8f64c488b9aa0",
+                "size": 66714784
             }
         ]
     },
@@ -16766,6 +17582,12 @@
                 "state": "AVAILABLE",
                 "md5": "36970b3168b52ccd14ee0ccded860694",
                 "size": 2337440
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "52c95cf24cfa63d152de1fef67db79cc",
+                "size": 2337856
             }
         ]
     },
@@ -16778,6 +17600,12 @@
                 "state": "AVAILABLE",
                 "md5": "d26878c9942657d4aa8b6a1507e00ca3",
                 "size": 3206432
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "11df44c211f9cf13873543740a7174a2",
+                "size": 3204448
             }
         ]
     },
@@ -16790,6 +17618,12 @@
                 "state": "AVAILABLE",
                 "md5": "92501d5069562cfb7ccad580c21b0e5e",
                 "size": 2285984
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "72e501d4b2ac0307b560704e0c1fe9aa",
+                "size": 2288960
             }
         ]
     },
@@ -16802,6 +17636,12 @@
                 "state": "AVAILABLE",
                 "md5": "3516fc5196697761fa920bdc166796d3",
                 "size": 2016416
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "bd6e7ef2e47f322a7a71d3c763fce95f",
+                "size": 2005696
             }
         ]
     },
@@ -16814,6 +17654,12 @@
                 "state": "AVAILABLE",
                 "md5": "188cfcce81166c47a4be269114528786",
                 "size": 4140000
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6719c463b9d07aa325616e3a354499db",
+                "size": 4141248
             }
         ]
     },
@@ -16826,6 +17672,12 @@
                 "state": "AVAILABLE",
                 "md5": "d7b9bc7e97cba25a63063e4b88ebba3a",
                 "size": 2194080
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c27436250010a24693be56a611fcca24",
+                "size": 2194112
             }
         ]
     },
@@ -16838,6 +17690,12 @@
                 "state": "AVAILABLE",
                 "md5": "a8ef0c3df3a9e1b7b1e3e5fb220a63d9",
                 "size": 4999168
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "04ce63951bb17d652d6fba3222c127da",
+                "size": 4995872
             }
         ]
     },
@@ -16850,6 +17708,12 @@
                 "state": "AVAILABLE",
                 "md5": "448d7ff83b6f450c27e38b4589c15311",
                 "size": 3426848
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "e9f86c32f623679e455f3d5d3c2bb80e",
+                "size": 3432128
             }
         ]
     },
@@ -16862,6 +17726,12 @@
                 "state": "AVAILABLE",
                 "md5": "1ef36bbe74f72b864ef1a6029de0311d",
                 "size": 1338176
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "c78b58b8a679fd2970c8616a30776318",
+                "size": 1336800
             }
         ]
     },
@@ -16874,6 +17744,12 @@
                 "state": "AVAILABLE",
                 "md5": "433aed3c5d467b227c8346f540a428a5",
                 "size": 3175968
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "dcc9e8903b498ab30163e61423f0ecfc",
+                "size": 3183232
             }
         ]
     },
@@ -16886,6 +17762,12 @@
                 "state": "AVAILABLE",
                 "md5": "8203aaebb82d4aeb8d379ab3db70aece",
                 "size": 2617120
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "57da5abf85093a7b926940339ad49a22",
+                "size": 2633024
             }
         ]
     },
@@ -16898,6 +17780,12 @@
                 "state": "AVAILABLE",
                 "md5": "7c5bd210a15f48fd99bb892784ea61c5",
                 "size": 3840736
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2d29665059c3022fe2cdd242fa8da475",
+                "size": 3838912
             }
         ]
     },
@@ -16910,6 +17798,12 @@
                 "state": "AVAILABLE",
                 "md5": "349110c8fd5e99ea246305fd649cb275",
                 "size": 2566144
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "fcb7366126570e5b4b22d27f2c6c5252",
+                "size": 2571104
             }
         ]
     },
@@ -16922,6 +17816,12 @@
                 "state": "AVAILABLE",
                 "md5": "4d9e93c8a72231ee77e405823a49f8bf",
                 "size": 4196128
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "79fbf9ffe6b84df28a3c3e124cc48921",
+                "size": 4195136
             }
         ]
     },
@@ -16934,6 +17834,12 @@
                 "state": "AVAILABLE",
                 "md5": "cfda45a7886f236fd71a0a923c2aa4dd",
                 "size": 3094176
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2bde401aacec5fe9c5b85f3056b1be96",
+                "size": 3091872
             }
         ]
     },
@@ -16946,6 +17852,696 @@
                 "state": "AVAILABLE",
                 "md5": "a860274c60b9349c41dadfe6a62321c5",
                 "size": 1957920
+            },
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6796ba4a609b3e94e8e6d9116cd038e6",
+                "size": 1961344
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Chap05_TV_Video_Story480Act640.usm": {
+        "filename": "Chap05_TV_Video_Story480Act640.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "21199df37b55b4d36775c73c2b916fa3",
+                "size": 2596864
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Chap05_TV_Video_Story480Act641.usm": {
+        "filename": "Chap05_TV_Video_Story480Act641.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b2782a64e24f8e0e855d4edc0e398b3f",
+                "size": 2673408
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Chap05_TV_Video_Story480Act642.usm": {
+        "filename": "Chap05_TV_Video_Story480Act642.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "f7438ba46f7e200612a5eabc68716f91",
+                "size": 2663712
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act3100.usm": {
+        "filename": "CS_Chap05_Act3100.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4695def05b3fdda0339629fdb07c2f0b",
+                "size": 8323552
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act680_f.usm": {
+        "filename": "CS_Chap05_Act680_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "6381e3aa1278386ea60d9bba5a1d0c40",
+                "size": 34729728
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act680_m.usm": {
+        "filename": "CS_Chap05_Act680_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "e793c3722d3a7613b1f34fac8b59560b",
+                "size": 34568192
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act690_f.usm": {
+        "filename": "CS_Chap05_Act690_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4e8822bee24c38cea15f47f8b15d1aa7",
+                "size": 31792192
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act690_m.usm": {
+        "filename": "CS_Chap05_Act690_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d45baa398f9af8f5efc4a666088b56cb",
+                "size": 31692192
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act700_f.usm": {
+        "filename": "CS_Chap05_Act700_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "890bf6d11590f1bf9850e2eac3795c04",
+                "size": 36632320
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act700_m.usm": {
+        "filename": "CS_Chap05_Act700_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "14affa130543ff2109d6a8c355e55f93",
+                "size": 36540224
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act710_f.usm": {
+        "filename": "CS_Chap05_Act710_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "df4e33078fb986ac7c93b2ed67535192",
+                "size": 21561696
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act710_m.usm": {
+        "filename": "CS_Chap05_Act710_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "80a0223e27802509ee89141a16077f73",
+                "size": 21560064
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act720_f.usm": {
+        "filename": "CS_Chap05_Act720_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b0c50598aa9d82ea82bb6a1033c91622",
+                "size": 53091392
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act720_m.usm": {
+        "filename": "CS_Chap05_Act720_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "2fe9e681a15461cc1638551fc4aed079",
+                "size": 53051200
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act730_f.usm": {
+        "filename": "CS_Chap05_Act730_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3e0e0d63f0c6a8905772d17375ce2423",
+                "size": 31413152
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act730_m.usm": {
+        "filename": "CS_Chap05_Act730_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "3a2dc9857adc289ee0976c8097312cb4",
+                "size": 31562368
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act740_f.usm": {
+        "filename": "CS_Chap05_Act740_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ca0e9d2a3a15b004b8d4b15348060c79",
+                "size": 44970016
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act740_m.usm": {
+        "filename": "CS_Chap05_Act740_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "98d7775ed7db4ebc8326a5dc3f5c9ec1",
+                "size": 44852896
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act750_f.usm": {
+        "filename": "CS_Chap05_Act750_f.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b55ac063566f13ad686ab3dfc0ea9436",
+                "size": 75670848
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_Chap05_Act750_m.usm": {
+        "filename": "CS_Chap05_Act750_m.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0b99149477e7d496004452687deb8312",
+                "size": 75745248
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0580.usm": {
+        "filename": "CS_ChapLoop05_Act0580.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4bc60f53abe0db7215033de8928c71dc",
+                "size": 9379456
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0581.usm": {
+        "filename": "CS_ChapLoop05_Act0581.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "01e7ede83a22eb264881c7e3e5e59db1",
+                "size": 9400160
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0582.usm": {
+        "filename": "CS_ChapLoop05_Act0582.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "411c70941f3a6f71425a9cc9477cefd5",
+                "size": 8899072
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0583.usm": {
+        "filename": "CS_ChapLoop05_Act0583.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "73464156235849941b11ac720c943e06",
+                "size": 9344096
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0584.usm": {
+        "filename": "CS_ChapLoop05_Act0584.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0ab2585608194f10d61cd82cdf35f54c",
+                "size": 9164128
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0585.usm": {
+        "filename": "CS_ChapLoop05_Act0585.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "9586e6ebe0ed7aaf30d2d22e418a29f6",
+                "size": 9356384
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0590.usm": {
+        "filename": "CS_ChapLoop05_Act0590.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ca37d162387a27cb0a8a8b2d0493e19b",
+                "size": 9666560
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0591.usm": {
+        "filename": "CS_ChapLoop05_Act0591.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "40cb0eb67d9ff455859441c2e006645a",
+                "size": 9657184
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0600.usm": {
+        "filename": "CS_ChapLoop05_Act0600.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a08e1b24cdf1f5644e6b602f60dd366a",
+                "size": 8983200
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0610.usm": {
+        "filename": "CS_ChapLoop05_Act0610.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "5faed74581d0ac63374f0308e5403384",
+                "size": 9885472
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0611.usm": {
+        "filename": "CS_ChapLoop05_Act0611.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a9864d1633681d4bcaf1bc248bfca4c4",
+                "size": 9972992
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0612.usm": {
+        "filename": "CS_ChapLoop05_Act0612.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "ab64043928438f5606c98e3e67b4546e",
+                "size": 10055392
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0620.usm": {
+        "filename": "CS_ChapLoop05_Act0620.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "8a4add068aa8012a75a61bfd67d29eee",
+                "size": 9603424
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0621.usm": {
+        "filename": "CS_ChapLoop05_Act0621.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d7310f783b97315369b873113d9b8a7f",
+                "size": 9513632
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0622.usm": {
+        "filename": "CS_ChapLoop05_Act0622.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "899d7a55edc4f3c922aed7381aa550f7",
+                "size": 9646016
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_ChapLoop05_Act0630.usm": {
+        "filename": "CS_ChapLoop05_Act0630.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7001bc0717ec938090bc945d7ec584a0",
+                "size": 10087200
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/CS_SkinShow_1151101.usm": {
+        "filename": "CS_SkinShow_1151101.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "711fd51a2e2fb32253f9fa4b84c97871",
+                "size": 41332640
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Guide.usm": {
+        "filename": "Activity_Bangboo_Guide.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "03a4475bacd8733f93bc05da8c072365",
+                "size": 4244288
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_1.usm": {
+        "filename": "Activity_Bangboo_Skill_1.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "1f80d47165a67fafca85c2e900e727b2",
+                "size": 2862400
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_10.usm": {
+        "filename": "Activity_Bangboo_Skill_10.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "9dff15519b6921e6b28cd0b404897ac6",
+                "size": 3501888
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_11.usm": {
+        "filename": "Activity_Bangboo_Skill_11.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "0d3f5af9b404eea3b3d7df4cbd57dfb3",
+                "size": 2905632
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_12.usm": {
+        "filename": "Activity_Bangboo_Skill_12.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "506de9d76226f46f05947956a7df208a",
+                "size": 2541920
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_13.usm": {
+        "filename": "Activity_Bangboo_Skill_13.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "65f0ab909ada6caf06f95d01b63cdac8",
+                "size": 1937920
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_14.usm": {
+        "filename": "Activity_Bangboo_Skill_14.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "a2e5ca101203945d4e4d069078f73146",
+                "size": 1046528
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_15.usm": {
+        "filename": "Activity_Bangboo_Skill_15.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "d2183b19dd747723c4d975ff00bd9082",
+                "size": 1434496
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_16.usm": {
+        "filename": "Activity_Bangboo_Skill_16.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "04b8bf953e8e52e5e6eacf2f544c9a6b",
+                "size": 2311904
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_17.usm": {
+        "filename": "Activity_Bangboo_Skill_17.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7a7c83312c5d8fe7ceac9d72cbe6a61c",
+                "size": 1683072
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_2.usm": {
+        "filename": "Activity_Bangboo_Skill_2.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "943099a753fc7f002ac4c5e8dda0ec24",
+                "size": 1498304
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_3.usm": {
+        "filename": "Activity_Bangboo_Skill_3.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "72242b94af5fe4189dd97602412f2d12",
+                "size": 2552416
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_4.usm": {
+        "filename": "Activity_Bangboo_Skill_4.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "311c8a0a1bb9483ce7ccedcd66d5747f",
+                "size": 2287296
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_5.usm": {
+        "filename": "Activity_Bangboo_Skill_5.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "4f07b582827b7f8f2bf402f5fa2f870d",
+                "size": 2551840
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_6.usm": {
+        "filename": "Activity_Bangboo_Skill_6.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "7f63ad88049e546bac6a2c0c34d670ad",
+                "size": 2379712
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_7.usm": {
+        "filename": "Activity_Bangboo_Skill_7.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "da78b36f17ee11f69810a92fadf6460f",
+                "size": 2278112
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_8.usm": {
+        "filename": "Activity_Bangboo_Skill_8.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "15a148d7ed2038704e787d1949382bca",
+                "size": 1375840
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_Bangboo_Skill_9.usm": {
+        "filename": "Activity_Bangboo_Skill_9.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "bcbc3b84d9c819df0b15ea20fbbe18bc",
+                "size": 2399296
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/Activity_DiceyDungeon_Guide.usm": {
+        "filename": "Activity_DiceyDungeon_Guide.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "b3f6e0c186c41298aa23cf287af11fbe",
+                "size": 4357120
+            }
+        ]
+    },
+    "StarRail_Data/StreamingAssets/Video/Windows/Guide/TrainPartyTrailer.usm": {
+        "filename": "TrainPartyTrailer.usm",
+        "state": "AVAILABLE",
+        "versions": [
+            {
+                "version": "4.8.0",
+                "state": "AVAILABLE",
+                "md5": "06f9931185828b9aa5c0ae1e7c347a84",
+                "size": 5993856
             }
         ]
     }
